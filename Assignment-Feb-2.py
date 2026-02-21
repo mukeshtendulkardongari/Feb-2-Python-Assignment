@@ -13,6 +13,10 @@ a=a-b
 print("After Swapping a:",a)
 print("After Swapping b:",b)
 
+# OUTPUT:
+# After Swapping a: 12
+# After Swapping b: 10
+
 # 2. Even–Odd Without Modulus
 
 # Given an integer n, determine whether it is even or odd without using the modulus (%) operator.
@@ -25,6 +29,8 @@ if (a&1)==0:
 else:
     print("Odd")
 
+# OUTPUT:
+# Odd
 
 # 3. Maximum of Three Using Operators
 
@@ -40,6 +46,8 @@ elif b>a and b>c:
 else:
     print("c is largest")
 
+# OUTPUT:
+# b is largest
 
 # 4.. Salary Deduction Calculator
 
@@ -63,6 +71,7 @@ tax_ded=(base_salary*10)/100
 insurance_ded=(base_salary*5)/100
 
 deductions=tax_ded+insurance_ded
+
 net_salary=base_salary-deductions
 
 print("Net Salary",net_salary)
@@ -71,4 +80,7 @@ if net_salary>=50000:
 else:
     print("Standard Income")
 
-
+# OUTPUT:
+# Enter salary:54000
+# Net Salary 45900.0
+# Standard Income
